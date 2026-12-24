@@ -1,0 +1,9 @@
+plurk:
+  admin_id: "16713667"
+  gin_id: "17637392"
+  test_user_ids: 
+    - "18175326"
+
+ollama:
+  model: "agin"
+  url: "http://localhost:11434/api/chat"
